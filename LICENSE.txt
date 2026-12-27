@@ -1,0 +1,10 @@
+Copyright (c) 2026 dragoncosmico. Todos los derechos reservados.
+
+Se permite usar este software gratuitamente, incluso en producciones musicales comerciales.
+No se permite venderlo, modificarlo, redistribuirlo, descompilarlo ni aplicarle ingeniería
+inversa, salvo autorización escrita del autor o cuando la ley lo permita expresamente.
+
+EL SOFTWARE SE ENTREGA "TAL CUAL", SIN GARANTÍAS. EL AUTOR NO RESPONDE POR DAÑOS
+DERIVADOS DE SU USO, EN LA MEDIDA PERMITIDA POR LA LEY.
+
+Los componentes de terceros conservan sus propias licencias.
